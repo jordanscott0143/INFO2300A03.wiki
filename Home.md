@@ -1,9 +1,0 @@
-Welcome to the INFO2300A03 wiki!
-
-THIS IS MY WIKI PAGE WHERE I AM ADDING AN ITEM
-
-
-ITEM: 
-
-
-Hello World
